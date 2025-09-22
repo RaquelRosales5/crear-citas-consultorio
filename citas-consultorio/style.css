@@ -1,0 +1,139 @@
+body {
+  background: linear-gradient(120deg, #e0eafc, #cfdef3);
+  font-family: 'Montserrat', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 540px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+  padding: 32px 24px 16px 24px;
+}
+
+header h1 {
+  color: #1976d2;
+  font-size: 2.2rem;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 24px;
+  font-size: 1.1rem;
+}
+
+.form-section h2, .citas-section h2 {
+  color: #1976d2;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.form-group {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+input[type="text"], input[type="date"], input[type="time"], select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #b0bec5;
+  font-size: 1rem;
+  background: #f7fafc;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus {
+  border: 1.5px solid #1976d2;
+  outline: none;
+}
+
+.btn-agendar {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+.btn-agendar:hover {
+  background: #125ea7;
+}
+
+.citas-section {
+  margin-top: 32px;
+}
+
+#buscador {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #b0bec5;
+  margin-bottom: 18px;
+  font-size: 1rem;
+}
+
+ul#lista-citas {
+  list-style: none;
+  padding: 0;
+}
+
+.cita-item {
+  background: #f7fafc;
+  border-left: 5px solid #1976d2;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+.cita-item:hover {
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.cita-info {
+  flex: 1;
+}
+
+.cita-actions button {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s;
+}
+
+.cita-actions button:hover {
+  background: #b71c1c;
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  font-size: 0.95rem;
+  margin-top: 32px;
+}
